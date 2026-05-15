@@ -1,0 +1,9 @@
+This is a sample speech text file for your langchain project.
+
+You can use this file for various purposes:
+- Text processing and analysis
+- Speech recognition examples
+- Natural language processing tasks
+- Data ingestion demonstrations
+
+Feel free to modify this content according to your specific needs.
